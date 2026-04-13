@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Excel files
+*.xlsx
+*.xls
+
+# OS files
+.DS_Store
+Thumbs.db
